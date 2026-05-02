@@ -39,42 +39,75 @@
         <div class="shop-page-container">
             <div class="shop-header">
                 <h1>Item Shop</h1>
-                <p>Tausche deine Klicks gegen Upgrades!</p>
+                <p>Tausche deine Klicks gegen Effekte und sinnvolle Freischaltungen fuer deine Seite.</p>
                 <div class="points-display">Punkte: <span class="player-points">0</span></div>
             </div>
 
             <div class="shop-grid">
                 <div class="shop-item-card" data-item-id="theme_dark" data-cost="50">
+                    <span class="shop-item-tag">Theme</span>
                     <h3>Dark Theme</h3>
                     <p class="item-description">Ein dunkles, elegantes Design.</p>
                     <div class="item-buy-area"><span class="item-price">Kosten: 50 Punkte</span><button
                             class="btn-shop">Kaufen</button></div>
                 </div>
                 <div class="shop-item-card" data-item-id="theme_neon" data-cost="100">
+                    <span class="shop-item-tag">Theme</span>
                     <h3>Neon Theme</h3>
                     <p class="item-description">Cyberpunk-Vibes mit leuchtenden Farben.</p>
                     <div class="item-buy-area"><span class="item-price">Kosten: 100 Punkte</span><button
                             class="btn-shop">Kaufen</button></div>
                 </div>
                 <div class="shop-item-card" data-item-id="mouse_trail" data-cost="150">
+                    <span class="shop-item-tag">Effect</span>
                     <h3>Maus-Spur</h3>
                     <p class="item-description">Ein Partikel-Effekt folgt deinem Cursor.</p>
                     <div class="item-buy-area"><span class="item-price">Kosten: 150 Punkte</span><button
                             class="btn-shop">Kaufen</button></div>
                 </div>
                 <div class="shop-item-card" data-item-id="autoclicker" data-cost="200">
+                    <span class="shop-item-tag">Boost</span>
                     <h3>Autoclicker</h3>
                     <p class="item-description">Generiert automatisch 1 Punkt alle 3 Sekunden.</p>
                     <div class="item-buy-area"><span class="item-price">Kosten: 200 Punkte</span><button
                             class="btn-shop">Kaufen</button></div>
                 </div>
+                <div class="shop-item-card" data-item-id="challenge_overview" data-cost="120">
+                    <span class="shop-item-tag">Uebersicht</span>
+                    <h3>Challenge-Uebersicht</h3>
+                    <p class="item-description">Schaltet eine komplette Ansicht aller kleinen Aufgaben und Belohnungen frei.</p>
+                    <div class="item-buy-area"><span class="item-price">Kosten: 120 Punkte</span><button
+                            class="btn-shop">Kaufen</button></div>
+                </div>
                 <div class="shop-item-card" data-item-id="secret_area" data-cost="500">
+                    <span class="shop-item-tag">Unlock</span>
                     <h3>Geheimer Bereich</h3>
                     <p class="item-description">Schaltet eine versteckte Seite frei.</p>
                     <div class="item-buy-area"><span class="item-price">Kosten: 500 Punkte</span><button
                             class="btn-shop">Kaufen</button></div>
                 </div>
             </div>
+
+            <section class="challenge-overview-panel" data-challenge-overview-locked>
+                <div class="shop-section-heading">
+                    <div>
+                        <p class="eyebrow">Locked</p>
+                        <h2>Challenge-Uebersicht</h2>
+                        <p>Kaufe die Challenge-Uebersicht im Shop, um alle aktuellen Aufgaben mit Fortschritt und Rewards zu sehen.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="challenge-overview-panel" data-challenge-overview-panel hidden>
+                <div class="shop-section-heading">
+                    <div>
+                        <p class="eyebrow">Freigeschaltet</p>
+                        <h2>Alle Challenges</h2>
+                        <p>Hier siehst du alle kleinen Tasks inklusive Fortschritt und direkter Belohnungs-Abholung.</p>
+                    </div>
+                </div>
+                <div class="challenge-board" data-challenge-board="full"></div>
+            </section>
 
             <div id="reactivate-game-mode-container" style="display:none; text-align:center; margin-top:2rem;">
                 <button id="reactivate-game-mode-btn" class="btn">Spielmodus aktivieren</button>
