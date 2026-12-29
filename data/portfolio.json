@@ -1,12 +1,12 @@
 {
-  "_hinweis": "Aktuelle Projekte in Entwicklung (nicht öffentlich aufgrund Datenschutz). Platzhalter-Beispiele entfernt.",
+  "_hinweis": "Aktuelle Projekte in Entwicklung (nicht öffentlich aufgrund Datenschutz). Platzhalter-Beispiele entfernt. Icons sind echte Bilddateien (SVG), keine Icon-Fonts.",
   "projects": [
     {
       "title": "VR Riff",
-      "description": "Aktuell in Entwicklung: Ein virtuelles Riff in VR. Noch nicht online, da das Projekt aus Datenschutzgründen nicht veröffentlicht wird.",
-      "icon": "assets/img/hallo.png",
-      "iconAlt": "VR Riff",
-      "tech": ["Godot", "VR", "GDScript"],
+      "description": "Aktuell in Entwicklung: Ein virtuelles Riff in VR, gebaut mit der Godot Game Engine. Noch nicht online, da das Projekt aus Datenschutzgründen nicht veröffentlicht wird.",
+      "icon": "../assets/icons/project-vr.svg",
+      "iconAlt": "VR Riff Icon",
+      "tech": ["Godot", "GDScript", "VR"],
       "status": "in Entwicklung",
       "online": false,
       "note": "Nicht öffentlich aufgrund Datenschutz",
@@ -15,13 +15,51 @@
     },
     {
       "title": "Schul-Navi (Helene-Lange-Gymnasium)",
-      "description": "Aktuell in Entwicklung: Eine Navigations-App zum Wegfinden im Schulgebäude des Helene-Lange-Gymnasiums Rendsburg. Noch nicht online, da das Projekt aus Datenschutzgründen nicht veröffentlicht wird.",
-      "icon": "assets/img/hallo.png",
-      "iconAlt": "Schul-Navi",
-      "tech": ["Flutter", "Dart", "Mobile"],
+      "description": "Aktuell in Entwicklung: Eine Navigations-App zum Wegfinden im Schulgebäude des Helene-Lange-Gymnasiums Rendsburg, gebaut mit Godot. Noch nicht online, da das Projekt aus Datenschutzgründen nicht veröffentlicht wird.",
+      "icon": "../assets/icons/project-navi.svg",
+      "iconAlt": "Schul-Navi Icon",
+      "tech": ["Godot", "GDScript"],
       "status": "in Entwicklung",
       "online": false,
       "note": "Nicht öffentlich aufgrund Datenschutz",
+      "primaryLink": null,
+      "links": []
+    },
+    {
+      "title": "Diese Portfolio-Website",
+      "description": "Diese persönliche Vorstellungs- und Portfolio-Website mit HTML, CSS und JavaScript – inklusive Gamification (Shop, Themes, Erfolge), Kontakt-Seite mit vCard/QR und dynamischem Portfolio.",
+      "icon": "../assets/icons/project-website.svg",
+      "iconAlt": "Portfolio-Website Icon",
+      "tech": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+      "status": "veröffentlicht",
+      "online": true,
+      "primaryLink": {
+        "label": "Website öffnen",
+        "href": "https://elbr07.github.io/IchBinElias/",
+        "external": true
+      },
+      "links": [
+        {
+          "label": "Website öffnen",
+          "href": "https://elbr07.github.io/IchBinElias/",
+          "external": true
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ElBr07/IchBinElias",
+          "external": true
+        }
+      ]
+    },
+    {
+      "title": "Kanbanboard (Schule)",
+      "description": "Kanbanboard, das im Rahmen der Schule mit KI entwickelt wurde. Da es noch relevant ist, muss es aus Datenschutzgründen privat bleiben und wird nicht veröffentlicht.",
+      "icon": "../assets/icons/project-kanban.svg",
+      "iconAlt": "Kanbanboard Icon",
+      "tech": ["HTML", "CSS", "JavaScript", "KI-gestützt"],
+      "status": "privat (Schule)",
+      "online": false,
+      "note": "Nicht öffentlich aufgrund Datenschutz / Schule",
       "primaryLink": null,
       "links": []
     }

@@ -180,7 +180,30 @@
             } else {
                 content = createLockedPlaceholder();
             }
-            details.appendChild(createRow("email", "E‑Mail", content));
+            details.appendChild(createRow("email", "E‑Mail (primär)", content));
+        }
+
+        // Alternate E-Mail (optional)
+        if (data.alternateEmail) {
+            let altContent;
+            if (showContactInfo) {
+                const span = el("span", "copy-link");
+                span.textContent = data.alternateEmail;
+                span.style.cursor = "pointer";
+                span.style.textDecoration = "underline";
+                span.title = "Klicken zum Kopieren";
+                span.addEventListener("click", () => {
+                    navigator.clipboard.writeText(data.alternateEmail).then(() => {
+                        const originalText = span.textContent;
+                        span.textContent = "Kopiert!";
+                        setTimeout(() => span.textContent = originalText, 1500);
+                    });
+                });
+                altContent = span;
+            } else {
+                altContent = createLockedPlaceholder();
+            }
+            details.appendChild(createRow("email", "E‑Mail (alternativ)", altContent));
         }
 
         // --- Public information - always shown ---
