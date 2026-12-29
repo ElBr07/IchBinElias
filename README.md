@@ -115,7 +115,7 @@ Der aktuelle Inhalt basiert auf meinem Lebenslauf (Stand 30.07.2026):
 | EDV / Skills | Godot, Flutter (lernen), Java, Python, HTML/CSS, JavaScript, GIT, LaTeX (Grundlagen), Office Suite |
 | Sprachen | Deutsch (Muttersprache), Englisch (verständlich) |
 | Hobbys | Programmieren, Schach, Schwimmen, Radfahren, Lesen |
-| E-Mail | elibraun2007@gmail.com |
+| E-Mail | elibraun2007@ik.me |
 | Telefon | +49 1590 6844175 |
 
 ## Technologien
@@ -132,7 +132,7 @@ Diese Website und die enthaltenen Inhalte (Texte, Code, Bilder) wurden von Elias
 
 ## Kontakt
 
-E-Mail: elibraun2007@gmail.com  
+E-Mail: elibraun2007@ik.me  
 GitHub: https://github.com/ElBr07  
 Portfolio: https://elbr07.github.io/IchBinElias/pages/portfolio.html  
 

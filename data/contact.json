@@ -10,7 +10,7 @@
   "region": "Schleswig-Holstein",
   "country": "Deutschland",
   "email": "elibraun2007@ik.me",
-  "alternateEmail": "elibraun2007@gmail.com",
+  "alternateEmail": "elibraun2007@ik.me",
   "phone": "",
   "mobile": "+49 1590 6844175",
   "website": "https://elbr07.github.io/IchBinElias/",
@@ -40,14 +40,14 @@
       "description": "Einblicke in die IT-Abteilung"
     }
   ],
-  "preferredContact": "E‑Mail (elibraun2007@ik.me) oder elibraun2007@gmail.com",
+  "preferredContact": "E‑Mail (elibraun2007@ik.me)",
   "notes": "Referenzen auf Anfrage. Bevorzugte Region: Schleswig-Holstein (SH).",
   "timezone": "Europe/Berlin",
   "references": [
     {
       "name": "Elias Braun",
       "role": "Programmierer / Schüler",
-      "contact": "elibraun2007@gmail.com"
+      "contact": "elibraun2007@ik.me"
     }
   ]
 }
