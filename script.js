@@ -60,17 +60,63 @@ document.addEventListener("DOMContentLoaded", () => {
     if (playModeToggle && typeof game !== 'undefined') {
         // Set initial state of the toggle
         playModeToggle.checked = game.state.playMode;
-        
-        // Hide banner if not in play mode
-        const banner = document.querySelector('.game-banner');
-        if(banner && !game.state.playMode) {
-            banner.style.display = 'none';
-        }
 
         // Add listener
         playModeToggle.addEventListener('change', (e) => {
             game.setPlayMode(e.target.checked);
         });
+    }
+
+    // -----------------------------------------------------------------
+    // 4. HOME REVEAL ANIMATION
+    // -----------------------------------------------------------------
+    const revealLines = document.querySelectorAll('.reveal-line');
+    if (revealLines.length > 0) {
+        const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
+
+        revealLines.forEach(line => {
+            line.style.setProperty('--line-offset', line.dataset.revealLine || '0');
+        });
+
+        const updateRevealProgress = () => {
+            const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+            const doc = document.documentElement;
+            const reachedPageBottom = window.scrollY + viewportHeight >= doc.scrollHeight - 2;
+
+            revealLines.forEach(line => {
+                if (reachedPageBottom) {
+                    line.style.setProperty('--line-progress', '1');
+                    return;
+                }
+
+                const rect = line.getBoundingClientRect();
+                const lineOffset = Number(line.dataset.revealLine || 0);
+                const start = viewportHeight * (0.99 - (lineOffset * 0.015));
+                const end = viewportHeight * (0.56 - (lineOffset * 0.02));
+                const rawProgress = (start - rect.top) / (start - end);
+                const progress = clamp(rawProgress, 0, 1);
+
+                line.style.setProperty('--line-progress', progress.toFixed(3));
+            });
+        };
+
+        let ticking = false;
+        const requestRevealUpdate = () => {
+            if (ticking) {
+                return;
+            }
+
+            ticking = true;
+            window.requestAnimationFrame(() => {
+                updateRevealProgress();
+                ticking = false;
+            });
+        };
+
+        updateRevealProgress();
+        window.addEventListener('scroll', requestRevealUpdate, { passive: true });
+        window.addEventListener('resize', requestRevealUpdate);
+        window.addEventListener('load', requestRevealUpdate);
     }
 
 });

@@ -1,0 +1,96 @@
+{
+  "_hinweis": "Ergänze hier deine eigenen Projekte. Jeder Eintrag braucht mindestens 'title', 'description' und 'tech'. Icons und Dateien liegen unter assets/.",
+  "projects": [
+    {
+      "title": "RaumFinder HeLaRD",
+      "description": "Interaktiver Schulraum-Finder für das Helene-Lange-Gymnasium Rendsburg. Gebaut mit der Godot Game Engine und als Web-App exportiert – hilft Schülerinnen und Schülern sowie Lehrern, Räume schnell zu finden.",
+      "icon": "assets/projects/RaumFinderHeLaRD/Schulraum_finder_HeLa.512x512.png",
+      "iconAlt": "RaumFinder HeLaRD Logo",
+      "tech": ["Godot", "Web Export", "GDScript"],
+      "status": "veröffentlicht",
+      "primaryLink": {
+        "label": "Projekt öffnen",
+        "href": "assets/projects/RaumFinderHeLaRD/index.html",
+        "external": false
+      },
+      "links": [
+        {
+          "label": "Projekt öffnen",
+          "href": "assets/projects/RaumFinderHeLaRD/index.html",
+          "external": false
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ElBr07",
+          "external": true
+        }
+      ]
+    },
+    {
+      "title": "Eigene Web-App",
+      "description": "Vorlage für ein eigenes Web-Projekt mit HTML, CSS und JavaScript. Hier kannst du dein nächstes Projekt eintragen.",
+      "icon": "assets/img/hallo.png",
+      "iconAlt": "Vorschaubild Web-App",
+      "tech": ["HTML", "CSS", "JavaScript"],
+      "status": "in Planung",
+      "primaryLink": {
+        "label": "GitHub",
+        "href": "https://github.com/ElBr07",
+        "external": true
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ElBr07",
+          "external": true
+        }
+      ]
+    },
+    {
+      "title": "Android-App (Flutter)",
+      "description": "Vorlage für eine eigene Android-App, entwickelt mit Flutter. APK-Download und Quellcode folgen.",
+      "icon": "assets/img/hallo.png",
+      "iconAlt": "Vorschaubild Android-App",
+      "tech": ["Flutter", "Android", "APK", "Mobile"],
+      "status": "in Planung",
+      "primaryLink": {
+        "label": "GitHub",
+        "href": "https://github.com/ElBr07",
+        "external": true
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "href": "https://github.com/ElBr07",
+          "external": true
+        },
+        {
+          "label": "APK Download",
+          "href": "assets/downloads/apks/meine-app.apk",
+          "download": true,
+          "external": false
+        }
+      ]
+    },
+    {
+      "title": "Kunden-Website (Referenz)",
+      "description": "Vorlage für eine externe Website-Referenz ohne Download. Ersetze diesen Eintrag durch ein echtes Projekt.",
+      "icon": "assets/img/hallo.png",
+      "iconAlt": "Vorschaubild Kunden-Website",
+      "tech": ["Website", "Responsive", "Frontend"],
+      "status": "Beispiel",
+      "primaryLink": {
+        "label": "Website besuchen",
+        "href": "https://elbr07.github.io/IchBinElias/",
+        "external": true
+      },
+      "links": [
+        {
+          "label": "Website besuchen",
+          "href": "https://elbr07.github.io/IchBinElias/",
+          "external": true
+        }
+      ]
+    }
+  ]
+}

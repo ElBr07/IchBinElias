@@ -2,33 +2,51 @@
   "fullName": "Elias Braun",
   "givenName": "Elias",
   "familyName": "Braun",
-  "jobTitle": "Softwareentwickler / Webentwickler",
-  "company": "Informatik AG an meiner Schule",
-  "street": "PlaceHolder",
-  "city": "PlaceHolder",
+  "jobTitle": "Schüler / angehender Softwareentwickler (Abitur 2027)",
+  "company": "Helene-Lange-Gymnasium Rendsburg – Informatik-AG",
+  "street": "Dorfstraße 58",
+  "city": "Rickert",
+  "postalCode": "24782",
   "region": "Schleswig-Holstein",
-  "postalCode": "PlaceHolder",
   "country": "Deutschland",
-  "email": "elibraun2007+interresse@gmail.com",
-  "phone": "PlaceHolder",
-  "mobile": "PlaceHolder",
-  "website": "https://enrichment-knoop.github.io/meine-website-ElBr07/pages/skills.html",
+  "email": "elibraun2007@gmail.com",
+  "phone": "",
+  "mobile": "+49 1590 6844175",
+  "website": "https://elbr07.github.io/IchBinElias/",
   "linkedin": "",
   "github": "https://github.com/ElBr07",
-  "portfolio": "https://enrichment-knoop.github.io/meine-website-ElBr07/pages/portfolio.html",
-  "resumeUrl": "https://enrichment-knoop.github.io/meine-website-ElBr07/pages/about.html",
-  "availability": "Ab sofort, 4 Wochen Kündigungsfrist",
-  "desiredRole": "Frontend / Fullstack Entwickler",
-  "salaryExpectation": "Verhandelbar / 50.000 EUR Jahresbrutto (Beispiel)",
-  "languages": ["Deutsch (Muttersprache)", "Englisch"],
-  "preferredContact": "E‑Mail oder LinkedIn",
-  "notes": "Bevorzugte Arbeitsorte: Remote / Berlin. Referenzen auf Anfrage.",
+  "portfolio": "https://elbr07.github.io/IchBinElias/pages/portfolio.html",
+  "resumeUrl": "../assets/downloads/Lebenslauf_Elias_Braun.pdf",
+  "availability": "Nach dem Abitur (2027), gerne Praktikum oder Ausbildung",
+  "desiredRole": "Junior Softwareentwickler / Frontend-Entwickler / Ausbildung Fachinformatiker",
+  "salaryExpectation": "",
+  "languages": ["Deutsch (Muttersprache)", "Englisch (verständlich)"],
+  "skills": ["Godot (Grundlagen)", "Flutter (im Lernen)", "Java", "Python", "HTML & CSS", "JavaScript", "Git", "LaTeX (Grundlagen)", "Office Suite"],
+  "hobbies": ["Programmieren", "Schach", "Schwimmen", "Radfahren", "Lesen"],
+  "school": "Helene-Lange-Gymnasium (HeLa), Rendsburg",
+  "schoolLeaving": "Voraussichtliches Abitur 2027 (Notendurchschnitt 2,27)",
+  "internships": [
+    {
+      "company": "Dampsoft Software Vertrieb GmbH, Damp",
+      "role": "Wirtschaftspraktikum",
+      "period": "04/2025 – 10/2025",
+      "description": "Einblicke in die Firmenstruktur, Schwerpunkt Produktentwicklung"
+    },
+    {
+      "company": "ACO Ahlmann SE & Co. KG, Büdelsdorf",
+      "role": "Schülerpraktikum IT",
+      "period": "02/2023 – 03/2023",
+      "description": "Einblicke in die IT-Abteilung"
+    }
+  ],
+  "preferredContact": "E‑Mail oder über das Kontaktformular der Website",
+  "notes": "Referenzen auf Anfrage. Bevorzugte Arbeitsorte: Remote / Region Rendsburg · Kiel.",
   "timezone": "Europe/Berlin",
   "references": [
     {
       "name": "Elias Braun",
-      "role": "Programmierer",
-      "contact": "elibraun2007+interresse@gmail.com"
+      "role": "Programmierer / Schüler",
+      "contact": "elibraun2007@gmail.com"
     }
   ]
 }

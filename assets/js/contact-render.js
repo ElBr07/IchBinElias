@@ -243,8 +243,18 @@
         const vcard = buildVCard(data);
         const qrImg = document.getElementById("contact-qr");
         const encoded = encodeURIComponent(vcard);
-        const qrUrl = ''//`https://chart.googleapis.com/chart?chs=300x300&cht=qr&chl=${encoded}&choe=UTF-8`;
+        // Kostenlose QR-Code-API (kein API-Key nötig). Erzeugt ein Bild der vCard.
+        const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encoded}`;
         qrImg.src = qrUrl;
+        qrImg.onerror = () => {
+            qrImg.style.display = "none";
+            const hint = document.createElement("p");
+            hint.textContent = "QR‑Code konnte nicht geladen werden (keine Internetverbindung). Nutze stattdessen den vCard‑Download.";
+            hint.style.color = "#b0b0b0";
+            hint.style.fontSize = "0.85rem";
+            hint.style.textAlign = "center";
+            qrImg.parentNode?.appendChild(hint);
+        };
 
         // vCard Download
         const vcardBlob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });

@@ -134,14 +134,6 @@ body {
    -------------------------------------------------------------- */
 
 
-/* Logo‑Platzhalter */
-.logo-placeholder {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.15);
-    border: 2px solid var(--accent-blue);
-}
 
 /* --------------------------------------------------------------
    3. Gemeinsame Styles für beide Nav‑Listen
@@ -309,6 +301,8 @@ body {
     /* allow the content inside this flex child to grow and scroll instead of being clipped */
     min-height: 0;
     /* Kein eigener Hintergrund, damit body-Gradient durchscheint */
+    display: flex;
+    flex-direction: column;
 }
 
 /* Modus‑Auswahl (Game‑Mode) */
@@ -347,10 +341,68 @@ body {
 /* HOME‑Bereich, Social‑Icons, Buttons … (gekürzt) */
 .home {
     font-size: larger;
-    width: fit-content;
-    border-radius: 50px;
-    padding: 20% 2% 8% 5%;
-    margin-left: 4%;
+    width: min(760px, calc(100% - 2rem));
+    max-width: 760px;
+    border-radius: 36px;
+    padding: 4.5rem 2rem 5rem;
+    margin: 0 auto;
+    text-align: center;
+    transform-origin: center bottom;
+}
+
+.home-intro {
+    max-width: 650px;
+    color: #d7f7ff;
+    line-height: 1.7;
+    margin: 1.2rem auto 0;
+}
+
+.home-intro-secondary {
+    color: #a9dbe8;
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.8rem;
+    justify-content: center;
+}
+
+.home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85rem 1.4rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.home-btn-secondary {
+    background: transparent;
+    border: 1px solid rgba(27, 206, 220, 0.7);
+}
+
+.home-reveal-lines {
+    margin-top: 1.25rem;
+    margin-bottom: 5.5rem;
+    overflow: visible;
+}
+
+.reveal-line {
+    --line-progress: 0;
+    --line-offset: 0;
+    opacity: calc(0.12 + (var(--line-progress) * 0.88));
+    transform:
+        translateY(calc((1 - var(--line-progress)) * (90px - (var(--line-offset) * 10px))))
+        scaleX(calc(0.35 + (var(--line-progress) * 0.65)));
+    transform-origin: center bottom;
+    filter: blur(calc((1 - var(--line-progress)) * 14px));
+    will-change: transform, opacity, filter;
+    transition:
+        opacity 0.08s linear,
+        transform 0.08s linear,
+        filter 0.08s linear;
 }
 
 .shop-section-heading {
@@ -396,6 +448,46 @@ body {
 .sci li a {
     font-size: 2.2em;
     color: #cc33ff;
+}
+
+/* Soziale Links auf der Home-Seite (SVG-Icons) */
+.sci-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    text-decoration: none;
+}
+.sci-link:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent-blue);
+    box-shadow: 0 10px 25px rgba(65, 105, 225, 0.35);
+}
+.sci-icon {
+    width: 22px;
+    height: 22px;
+    filter: drop-shadow(0 0 1px rgba(0,0,0,0.4));
+}
+
+/* Hero-Text-Verbesserungen */
+.home-eyebrow {
+    color: #1bcedc;
+    font-size: 0.85rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+.home-subline {
+    color: #a9dbe8;
+    font-size: 1.15rem;
+    margin: 0.4rem 0 1.2rem;
+    font-weight: 500;
 }
 
 .btn {
@@ -578,12 +670,81 @@ body {
     border-radius: 10px;
 }
 
+.aboutp p + p {
+    margin-top: 1.2rem;
+}
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1.8rem;
+}
+
+.about-highlight-card {
+    padding: 1rem 1.1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(27, 206, 220, 0.28);
+    border-radius: 14px;
+}
+
+.about-highlight-card h2 {
+    color: #d8ffff;
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+}
+
+.about-list {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: #c7f5ff;
+}
+
+.about-list li + li {
+    margin-top: 0.55rem;
+}
+
 .adminpic-placeholder {
     width: 100%;
     height: 50vh;
     background: rgba(255, 255, 255, 0.07);
     border: 2px dashed var(--accent-blue);
     border-radius: 10px;
+}
+
+.about-profile-card {
+    height: auto;
+    min-height: 320px;
+    padding: 1.4rem 1.2rem;
+    border-style: solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-profile-card h2 {
+    color: #d8ffff;
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+}
+
+.about-profile-list {
+    list-style: none;
+    display: grid;
+    gap: 0.9rem;
+    color: #d7f7ff;
+}
+
+.about-profile-list li {
+    padding: 0.85rem 0.9rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(27, 206, 220, 0.2);
+    line-height: 1.5;
+}
+
+.about-profile-list strong {
+    color: #0ae2d2;
 }
 
 /* Mobile: admin pic placeholder should auto-size */
@@ -753,12 +914,6 @@ body {
     .proficiency {
         font-size: 0.85rem;
     }
-}
-
-.myskill h1 {
-    text-align: center;
-    color: #1bcedc;
-    margin: 30px 0;
 }
 
 .pro2 {
@@ -1013,11 +1168,32 @@ body {
 
     /* Layout-Anpassungen */
     .home {
-        padding: 10% 5%;
-        margin-left: 0;
+        padding: 3rem 1.1rem 3.5rem;
         width: 100%;
-        text-align: center;
         border-radius: 20px;
+    }
+
+    .home-intro {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-actions {
+        justify-content: center;
+    }
+
+    .reveal-line {
+        transform:
+            translateY(calc((1 - var(--line-progress)) * (60px - (var(--line-offset) * 8px))))
+            scaleX(calc(0.48 + (var(--line-progress) * 0.52)));
+    }
+
+    .home-reveal-lines {
+        margin-bottom: 4.25rem;
+    }
+
+    .game-banner {
+        margin: 0 1rem 0.75rem;
     }
 
     .sci {
@@ -1034,6 +1210,10 @@ body {
         padding: 15px;
         font-size: 1rem;
         margin: 10px;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
     }
 
     /* Mode-Box */
@@ -1184,10 +1364,6 @@ body {
     color: rgba(224, 224, 224, 0.8);
     text-align: center;
     margin-top: 0.6rem;
-}
-
-.hidden {
-    display: none;
 }
 
 @media (max-width: 900px) {
@@ -1471,7 +1647,7 @@ body.theme-neon .game-notification {
 /* Play Mode Banner on Home Page */
 .game-banner {
     padding: 1.5rem;
-    margin: 0 auto 2rem auto;
+    margin: 0 auto 0.75rem auto;
     max-width: 800px;
     background: rgba(27, 39, 53, 0.7);
     border: 1px solid rgba(65, 105, 225, 0.3);

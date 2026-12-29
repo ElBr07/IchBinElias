@@ -15,5 +15,6 @@
         "titleBar.activeForeground": "#e7e7e7",
         "titleBar.inactiveBackground": "#25252599",
         "titleBar.inactiveForeground": "#e7e7e799"
-    }
+    },
+    "liveServer.settings.port": 5501
 }

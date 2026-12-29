@@ -10,23 +10,23 @@ const achievements = {
   },
   first_click: {
     points: 5,
-    description: "Ein Klick fuer dich, ein grosser Klick fuer die Menschheit.",
+    description: "Ein Klick für dich, ein großer Klick für die Menschheit.",
   },
   clicks_10: { points: 10, description: "10 Klicks! Du kommst in Fahrt." },
   clicks_20: { points: 10, description: "20 Klicks! Weiter so." },
   clicks_30: { points: 10, description: "30 Klicks! Ein echter Klicker." },
-  clicks_40: { points: 10, description: "40 Klicks! Nicht aufhoeren." },
+  clicks_40: { points: 10, description: "40 Klicks! Nicht aufhören." },
   clicks_50: {
     points: 25,
-    description: "50 Klicks! Die Haelfte ist geschafft.",
+    description: "50 Klicks! Die Hälfte ist geschafft.",
   },
-  clicks_60: { points: 15, description: "60 Klicks. Der Finger glueht." },
+  clicks_60: { points: 15, description: "60 Klicks. Der Finger glüht." },
   clicks_70: { points: 15, description: "70 Klicks. Fast wie ein Pro." },
   clicks_80: { points: 15, description: "80 Klicks. Endspurt." },
   clicks_90: { points: 15, description: "90 Klicks! Fast da." },
   clicks_100: { points: 50, description: "100 Klicks! Klick-Meister!" },
   clicks_150: { points: 75, description: "150 Klicks! Unglaublich!" },
-  clicks_200: { points: 100, description: "200 Klicks! Legendaer!" },
+  clicks_200: { points: 100, description: "200 Klicks! Legendär!" },
   clicked_skills: {
     points: 20,
     description: "Du hast deine Skills gezeigt und die Skills-Seite besucht.",
@@ -47,7 +47,7 @@ const achievements = {
   visited_shop: { points: 10, description: "Einmal im Shop umgeschaut." },
   checked_impressum: {
     points: 25,
-    description: "Gruendlichkeit wird belohnt! Impressum gelesen.",
+    description: "Gründlichkeit wird belohnt! Impressum gelesen.",
   },
   found_secret_area: {
     points: 50,
@@ -92,7 +92,7 @@ const challengeDefinitions = {
   },
   project_hunter: {
     title: "Project Hunter",
-    description: "Oeffne mindestens ein Projekt aus deinem Portfolio.",
+    description: "Öffne mindestens ein Projekt aus deinem Portfolio.",
     goal: 1,
     reward: 60,
     progress: (state) => state.stats.projectOpens,
@@ -669,10 +669,10 @@ const game = {
           item.classList.toggle("active", active);
           priceEl.textContent = this.state.playMode
             ? "Gekauft"
-            : "Im freien Modus verfuegbar";
+            : "Im freien Modus verfügbar";
 
           if (active) {
-            button.textContent = "Abwaehlen";
+            button.textContent = "Abwählen";
             button.onclick = () => this.deactivateItem(itemId);
           } else {
             button.textContent = "Aktivieren";
@@ -681,19 +681,19 @@ const game = {
         } else if (itemId === "secret_area") {
           priceEl.textContent = this.state.playMode
             ? "Gekauft"
-            : "Im freien Modus verfuegbar";
+            : "Im freien Modus verfügbar";
           button.textContent = "Betreten";
           button.onclick = () => (window.location.href = "secret.html");
         } else if (itemId === "challenge_overview") {
           priceEl.textContent = this.state.playMode
             ? "Gekauft"
-            : "Im freien Modus verfuegbar";
+            : "Im freien Modus verfügbar";
           button.textContent = "Freigeschaltet";
           button.disabled = true;
         } else {
           priceEl.textContent = this.state.playMode
             ? "Gekauft"
-            : "Im freien Modus verfuegbar";
+            : "Im freien Modus verfügbar";
           button.textContent = "Aktiv";
           button.disabled = true;
         }
@@ -737,7 +737,7 @@ const game = {
       }
       choice.dataset.themeId = itemId;
       choice.dataset.themeColor = option.id;
-      choice.setAttribute("aria-label", `${option.label} auswaehlen`);
+      choice.setAttribute("aria-label", `${option.label} auswählen`);
       choice.title = option.label;
       choice.style.setProperty("--swatch-main", option.accent);
       choice.style.setProperty(
